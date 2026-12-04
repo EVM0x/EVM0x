@@ -41,13 +41,12 @@ Hey, I'm **EVM0x** - Web3 dev, bot engineer, AI agent builder. I ship autonomous
 
 | Project | Description |
 |:--------|:------------|
-| [splitmon](https://github.com/EVM0x/splitmon) | 🪙 Onchain bill splitter on Monad — Spark Hackathon submission |
-| [poker-bot](https://github.com/EVM0x/poker-bot) | ♠️ AI poker bots for arena.dev.fun |
-| [04-zkapp-browser-ui](https://github.com/EVM0x/04-zkapp-browser-ui) | ⭐ zkApp browser interface (10★) |
-| [Owshen-Network](https://github.com/EVM0x/Owshen-Network) | 🔐 Owshen Network Tutorial (4★) |
-| [github-script](https://github.com/EVM0x/github-script) | ⚡ GitHub Actions scripting |
-| [OpenAgents](https://github.com/EVM0x/OpenAgents) | 🤖 AI Agent Orchestration Protocol |
-| [BEVM-Testnet-Fullnode](https://github.com/EVM0x/BEVM-Testnet-Fullnode) | 🖥️ BEVM Testnet Fullnode (3★) |
+| [splitmon](https://github.com/EVM0x/splitmon) | 🪙 Onchain bill splitter — live contract on Monad, 39 tests on real EVM bytecode that caught two accounting bugs |
+| [github-core-clone-01](https://github.com/EVM0x/github-core-clone-01) | 🔧 A GitHub-compatible git forge in one process — git smart HTTP v2, REST API, issues |
+| [squeek-pack](https://github.com/EVM0x/squeek-pack) | 🕹️ Arcade on Squeekchain's round arithmetic — [live](https://squeekpack.evm0x.com) |
+| [zk-gatekeeper-agent](https://github.com/EVM0x/zk-gatekeeper-agent) | 🔐 Groth16 proof-backed payment agent for zkVerify Agent Games |
+| [04-zkapp-browser-ui](https://github.com/EVM0x/04-zkapp-browser-ui) | ⭐ Compile, verify and deploy zkApp circuits in the browser (11★) |
+| [poker-bot](https://github.com/EVM0x/poker-bot) | ♠️ Poker agents on EV-adjusted strategy, run on arena.dev.fun |
 
 ### 🛠️ Stack
 
